@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=Conky
+Comment=System Monitor
+Exec=bash -c "sleep 3 && conky -c $HOME/.config/conky/conky.conf -d"
+StartupNotify=false
+X-GNOME-Autostart-enabled=true
+X-KDE-autostart-phase=2
+X-KDE-autostart-after=panel
+OnlyShowIn=KDE;GNOME;XFCE;
