@@ -43,7 +43,7 @@ sudo dnf install conky adobe-source-code-pro-fonts
 
 1. **Clone repository:**
    ```bash
-   git clone <URL_REPO_ANDA> ~/git/conky-config
+   git clone git@github.com:bagusnusantara/conky-config.git ~/git/conky-config
    cd ~/git/conky-config
    ```
 
